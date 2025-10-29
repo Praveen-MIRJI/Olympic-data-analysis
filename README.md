@@ -2,6 +2,8 @@
 
 A professional, interactive web application for analyzing Olympic Games data with modern visualizations and comprehensive insights.
 
+## Live Demo : 
+https://praveen-mirji-olympic-data-analysis-app-aotifh.streamlit.app/
 ## ✨ Features
 
 ### 🏆 Medal Tally Analysis
